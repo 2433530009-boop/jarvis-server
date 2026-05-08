@@ -8,7 +8,7 @@ const PROXY_URL     = "https://goldenglow.webn.cc/v1/chat/completions";
 const PROXY_API_KEY = "gg-gcli-BkNpa_6yhUtN3oDV-VEiD2NKKhEgBHJXRT27wPSg-Ew";
 
 // Cấu hình Fish Audio
-const FISH_AUDIO_API_KEY = "5f4bee9256564d38b36146a76d5aec90";
+const FISH_AUDIO_API_KEY = "627f2a7167a54c4490eb141a8d5b6012";
 const FISH_VOICE_MODEL_ID = "2863e0c965a84902af37b404701d7451";
 // ────────────────────────────────────────────────────────────
 
